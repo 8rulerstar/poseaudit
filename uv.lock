@@ -2279,7 +2279,7 @@ wheels = [
 
 [[package]]
 name = "supervision"
-version = "0.31.3"
+version = "0.32.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "av", version = "17.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
@@ -2300,9 +2300,9 @@ dependencies = [
     { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/70/31/50c663b95dfaed26bc86ba4ca9112ab48b95b5a2be9941482e3faf0be2e7/supervision-0.31.3.tar.gz", hash = "sha256:06e386d3fade66ea8c39acb8111039603a6dbb36da00de8c858e638d6dd5b412", size = 439325, upload-time = "2026-10-28T08:39:50.721Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/78/d3/017dd5c39a1db6b76be654ec2097679df57d15679e2e103098b47b94e527/supervision-0.32.3.tar.gz", hash = "sha256:5f5ccae96e82820436ce7df3a9cd944230c276507c6009b6858e2b06fc88d4fe", size = 536433, upload-time = "2026-11-26T09:34:44.097Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4c/dc/f70d83c47b94df4e5ee83cd85fd30cfacf6139d0d3f1414602328c9d0b12/supervision-0.31.3-py3-none-any.whl", hash = "sha256:39de91e7d890eb70994ef7beb233cbae7c0dc1491290ff5ef52abeedb1ad52a0", size = 481669, upload-time = "2026-10-28T08:39:48.726Z" },
+    { url = "https://files.pythonhosted.org/packages/82/26/c66be5c79de813295c5f852898d57514470d82bd56844e17a7c6aece28f5/supervision-0.32.3-py3-none-any.whl", hash = "sha256:9bd66ee8790f45002e1f1dc33d6ce40ae6f839bcda0ba2e1ba2b8b58461e74b0", size = 580561, upload-time = "2026-11-26T09:34:42.595Z" },
 ]
 
 [[package]]
